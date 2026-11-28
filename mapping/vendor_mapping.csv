@@ -1,0 +1,7 @@
+legacy_field,target_field,rule,required
+VEND_NO,SupplierNumber,"strip, uppercase, prefix 'S-'",Y
+VEND_NAME,SupplierName,"trim, collapse spaces, title case",Y
+TAX_ID,TaxRegistrationNumber,"digits only, must be 9 digits",Y
+PROV,ProvinceCode,"map full name to 2-letter code",Y
+PAY_TERMS,PaymentTerms,"N30 -> NET 30, N45 -> NET 45, IMM -> IMMEDIATE",Y
+STATUS,ActiveFlag,"A -> Y, I -> N",Y
