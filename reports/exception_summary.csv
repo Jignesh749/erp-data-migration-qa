@@ -1,0 +1,9 @@
+entity,reason,records
+invoice,Invalid invoice date,20
+invoice,Unmapped GL account,15
+invoice,Duplicate invoice,14
+vendor,Missing tax ID,11
+invoice,Supplier not found (orphan),9
+vendor,Tax ID not 9 digits,8
+invoice,Negative amount (needs credit-memo review),7
+vendor,Duplicate supplier number after standardisation,6

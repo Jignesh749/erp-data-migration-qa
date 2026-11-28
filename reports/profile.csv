@@ -1,0 +1,13 @@
+table,column,rows,null_pct,distinct,example
+legacy_vendors,VEND_NO,406,0.0,406,v1000
+legacy_vendors,VEND_NAME,406,0.0,81,Prairie Electric Ltd
+legacy_vendors,TAX_ID,406,2.71,382,974135985
+legacy_vendors,PROV,406,0.0,7,British Columbia
+legacy_vendors,PAY_TERMS,406,0.0,3,N30
+legacy_vendors,STATUS,406,0.0,2,A
+legacy_invoices,INV_NO,6014,0.0,6000,INV200000
+legacy_invoices,VEND_NO,6014,0.0,401,v1125
+legacy_invoices,INV_DATE,6014,0.0,731,2024-11-23
+legacy_invoices,GL_ACCT,6014,0.0,10,5100
+legacy_invoices,AMOUNT,6014,0.0,5981,6077.67
+legacy_invoices,CURRENCY,6014,0.0,1,CAD

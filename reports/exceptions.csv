@@ -1,0 +1,91 @@
+entity,record_key,reason
+vendor,v1051,Missing tax ID
+vendor,v1083,Missing tax ID
+vendor,v1142,Missing tax ID
+vendor,v1182,Missing tax ID
+vendor,v1278,Missing tax ID
+vendor,v1287,Missing tax ID
+vendor,v1307,Missing tax ID
+vendor,v1322,Missing tax ID
+vendor,v1330,Missing tax ID
+vendor,v1384,Missing tax ID
+vendor,v1396,Missing tax ID
+vendor,v1008,Tax ID not 9 digits
+vendor,v1023,Tax ID not 9 digits
+vendor,v1130,Tax ID not 9 digits
+vendor,v1211,Tax ID not 9 digits
+vendor,v1241,Tax ID not 9 digits
+vendor,v1242,Tax ID not 9 digits
+vendor,v1251,Tax ID not 9 digits
+vendor,v1293,Tax ID not 9 digits
+vendor,V1265,Duplicate supplier number after standardisation
+vendor,V1065,Duplicate supplier number after standardisation
+vendor,V1120,Duplicate supplier number after standardisation
+vendor,V1132,Duplicate supplier number after standardisation
+vendor,V1378,Duplicate supplier number after standardisation
+vendor,V1026,Duplicate supplier number after standardisation
+invoice,INV200159,Invalid invoice date
+invoice,INV200481,Invalid invoice date
+invoice,INV201234,Invalid invoice date
+invoice,INV201684,Invalid invoice date
+invoice,INV202861,Invalid invoice date
+invoice,INV202958,Invalid invoice date
+invoice,INV203000,Invalid invoice date
+invoice,INV203095,Invalid invoice date
+invoice,INV203119,Invalid invoice date
+invoice,INV203131,Invalid invoice date
+invoice,INV203173,Invalid invoice date
+invoice,INV203638,Invalid invoice date
+invoice,INV203654,Invalid invoice date
+invoice,INV203897,Invalid invoice date
+invoice,INV203905,Invalid invoice date
+invoice,INV204077,Invalid invoice date
+invoice,INV204254,Invalid invoice date
+invoice,INV205779,Invalid invoice date
+invoice,INV205955,Invalid invoice date
+invoice,INV205988,Invalid invoice date
+invoice,INV200402,Unmapped GL account
+invoice,INV200756,Unmapped GL account
+invoice,INV201409,Unmapped GL account
+invoice,INV201635,Unmapped GL account
+invoice,INV201768,Unmapped GL account
+invoice,INV201812,Unmapped GL account
+invoice,INV203122,Unmapped GL account
+invoice,INV203138,Unmapped GL account
+invoice,INV204090,Unmapped GL account
+invoice,INV204400,Unmapped GL account
+invoice,INV204473,Unmapped GL account
+invoice,INV204884,Unmapped GL account
+invoice,INV204996,Unmapped GL account
+invoice,INV205565,Unmapped GL account
+invoice,INV205927,Unmapped GL account
+invoice,INV200679,Supplier not found (orphan)
+invoice,INV201139,Supplier not found (orphan)
+invoice,INV201442,Supplier not found (orphan)
+invoice,INV202325,Supplier not found (orphan)
+invoice,INV202710,Supplier not found (orphan)
+invoice,INV203937,Supplier not found (orphan)
+invoice,INV205101,Supplier not found (orphan)
+invoice,INV205299,Supplier not found (orphan)
+invoice,INV205649,Supplier not found (orphan)
+invoice,INV200531,Negative amount (needs credit-memo review)
+invoice,INV203157,Negative amount (needs credit-memo review)
+invoice,INV203395,Negative amount (needs credit-memo review)
+invoice,INV203725,Negative amount (needs credit-memo review)
+invoice,INV203917,Negative amount (needs credit-memo review)
+invoice,INV204745,Negative amount (needs credit-memo review)
+invoice,INV205381,Negative amount (needs credit-memo review)
+invoice,INV201483,Duplicate invoice
+invoice,INV202185,Duplicate invoice
+invoice,INV202520,Duplicate invoice
+invoice,INV203721,Duplicate invoice
+invoice,INV203727,Duplicate invoice
+invoice,INV204524,Duplicate invoice
+invoice,INV200234,Duplicate invoice
+invoice,INV204735,Duplicate invoice
+invoice,INV205839,Duplicate invoice
+invoice,INV202939,Duplicate invoice
+invoice,INV203053,Duplicate invoice
+invoice,INV200867,Duplicate invoice
+invoice,INV200276,Duplicate invoice
+invoice,INV205798,Duplicate invoice
